@@ -382,7 +382,7 @@
         <!-- 本月结余 -->
         <section class="hero" aria-label="本月结余总览">
           <div class="label">本月结余</div>
-          <div class="big num"><span class="cur">$</span>-544.79</div>
+          <div class="big num"><span class="cur">$</span>-1,368.90</div>
           <div class="io">
             <div class="io-row">
               <span class="tag">收入</span>
@@ -392,7 +392,7 @@
             <div class="io-row">
               <span class="tag">支出</span>
               <div class="track"><i class="fill-out" data-w="0"></i></div>
-              <span class="amt num">$544.79<small>上月 $5,560.82</small></span>
+              <span class="amt num">$1,368.90<small>上月 $5,630.82</small></span>
             </div>
           </div>
         </section>
@@ -401,17 +401,17 @@
         <section class="grid" aria-label="核心指标">
           <div class="stat">
             <div class="k">支出环比</div>
-            <div class="v num">−90.2%</div>
-            <div class="d">比上月少花 <span class="down num">$5,016.03</span></div>
+            <div class="v num">−75.7%</div>
+            <div class="d">比上月少花 <span class="down num">$4,261.92</span></div>
           </div>
           <div class="stat">
             <div class="k">本月日均支出</div>
-            <div class="v num">$272.39</div>
+            <div class="v num">$456.30</div>
             <div class="d">按本月已过天数计</div>
           </div>
           <div class="stat">
             <div class="k">本月最大单笔</div>
-            <div class="v num">$300.00</div>
+            <div class="v num">$353.59</div>
             <div class="d">单笔支出最高金额</div>
           </div>
           <div class="stat">
@@ -421,19 +421,19 @@
           </div>
           <div class="stat">
             <div class="k">年累计支出</div>
-            <div class="v num">$61,309.98</div>
+            <div class="v num">$62,204.09</div>
             <div class="d">过去 12 个月合计</div>
           </div>
           <div class="stat">
             <div class="k">12 个月储蓄率</div>
-            <div class="v num">57.0%</div>
-            <div class="d">累计结余 <span class="num">$81,337.62</span></div>
+            <div class="v num">56.4%</div>
+            <div class="d">累计结余 <span class="num">$80,443.51</span></div>
           </div>
         </section>
 
         <!-- 本月分类支出占比（2D 饼图） -->
         <section class="card" aria-label="本月分类支出占比">
-          <h2>本月分类支出占比 <span class="sub">合计 $544.79</span></h2>
+          <h2>本月分类支出占比 <span class="sub">合计 $1,368.90</span></h2>
           <div class="chart-box" id="pieChart"></div>
           <div class="pie-legend" id="pieLegend"></div>
         </section>
@@ -442,12 +442,12 @@
         <h2 class="group-title">智能分析</h2>
         <section class="card insight-card c-blue" aria-label="本月总结">
           <h3><span class="ic">📝</span>本月总结</h3>
-          <p>12 月截至 02 日共支出 <b class="num">$544.79</b>（2 笔），日均 <b class="num">$272.39</b>；最大单笔 <b class="num">$300.00</b>（Zelle Payment To · 12-01）。</p>
-          <p>支出最高分类 <b>转账 <span class="num">$300.00</span></b>（占 55.1%）；增长最快 <b>转账</b>，较上月增加 <b class="num">$32.76</b>（+12.3%）。</p>
+          <p>12 月截至 03 日共支出 <b class="num">$1,368.90</b>（6 笔），日均 <b class="num">$456.30</b>；最大单笔 <b class="num">$353.59</b>（Amazon · 12-01）。</p>
+          <p>支出最高分类 <b>购物 <span class="num">$968.90</span></b>（占 70.8%）；增长最快 <b>转账</b>，较上月增加 <b class="num">$132.76</b>（+49.7%）。</p>
         </section>
         <section class="card insight-card c-red" aria-label="异常消费">
           <h3><span class="ic">⚠️</span>异常消费</h3>
-          <p>异常消费：本月样本较少，暂不判断。</p>
+          <p>异常消费：本月暂无明显高于日常水平的单笔支出。</p>
         </section>
         <section class="card insight-card c-red" aria-label="提醒">
           <h3><span class="ic">🚨</span>提醒</h3>
@@ -464,7 +464,7 @@
         <section class="card" aria-label="本月支出分类明细">
           <h2>支出分类 <span class="sub">本月</span></h2>
           <div id="cats"></div>
-          <div class="cat-total"><span>合计</span><span class="num">$544.79</span></div>
+          <div class="cat-total"><span>合计</span><span class="num">$1,368.90</span></div>
         </section>
 
         <!-- Top 10 单笔 -->
@@ -481,10 +481,10 @@
 
         <!-- 最近 30 天 -->
         <section class="card" aria-label="最近 30 天每日支出">
-          <h2>最近 30 天支出 <span class="sub">11-04 至 12-01</span></h2>
+          <h2>最近 30 天支出 <span class="sub">11-05 至 12-02</span></h2>
           <div class="chart-box" id="dailyChart"></div>
           <div class="daily-info" id="dailyInfo" aria-live="polite"><span class="d-date" id="dailyDate"></span><span class="d-amt num" id="dailyAmt"></span></div>
-          <div class="daily-note">11-29 单日最高 $569.22。</div>
+          <div class="daily-note">12-01 单日最高 $898.38。</div>
         </section>
 
         <!-- 最近交易 -->
@@ -516,8 +516,8 @@
           <div class="mrow total-top">
             <span>12 个月合计</span>
             <span class="num">$142,647.60</span>
-            <span class="num">$61,309.98</span>
-            <span class="bal num pos">+$81,337.62<span class="rate">储蓄率 57.0%</span></span>
+            <span class="num">$62,204.09</span>
+            <span class="bal num pos">+$80,443.51<span class="rate">储蓄率 56.4%</span></span>
           </div>
           <div id="months"></div>
         </section>
@@ -528,14 +528,14 @@
       <footer>
         数据来自 Google Sheet「个人支出管理」，每日自动同步<br />
         本页为打开时的快照，金额单位为美元（USD）<br />
-        最后更新：<span id="lastUpdate">2026-12-02</span>
+        最后更新：<span id="lastUpdate">2026-12-03</span>
       </footer>
     </main>
 
     <script>
       var CATS = [
-        { name: "转账", amt: 300.00, pct: 55.1, color: "#7d9b76" },
-        { name: "购物", amt: 244.79, pct: 44.9, color: "#5b7fa6" },
+        { name: "购物", amt: 968.90, pct: 70.8, color: "#5b7fa6" },
+        { name: "转账", amt: 400.00, pct: 29.2, color: "#7d9b76" },
         { name: "医疗", amt: 0.00, pct: 0.0, color: "#c0857d" },
         { name: "餐饮", amt: 0.00, pct: 0.0, color: "#bfa05a" },
         { name: "超市", amt: 0.00, pct: 0.0, color: "#8fa998" },
@@ -559,22 +559,27 @@
         { m: "8月", inc: 8701.55, exp: 2285.10, bal: 6416.45 },
         { m: "9月", inc: 8362.80, exp: 10288.40, bal: -1925.60 },
         { m: "10月", inc: 65197.06, exp: 7224.65, bal: 57972.41 },
-        { m: "11月", inc: 13190.74, exp: 5560.82, bal: 7629.92 },
-        { m: "12月", inc: 0.00, exp: 544.79, bal: -544.79, cur: true }
+        { m: "11月", inc: 13190.74, exp: 5630.82, bal: 7559.92 },
+        { m: "12月", inc: 0.00, exp: 1368.90, bal: -1368.90, cur: true }
       ];
 
       var TOP10 = [
+        { d: "12-01", name: "Amazon", amt: 353.59, cat: "购物" },
         { d: "12-01", name: "Zelle Payment To", amt: 300.00, cat: "转账" },
-        { d: "12-01", name: "Yamibuy", amt: 244.79, cat: "购物" }
+        { d: "12-02", name: "Yamibuy", amt: 246.98, cat: "购物" },
+        { d: "12-01", name: "Yami", amt: 244.79, cat: "购物" },
+        { d: "12-02", name: "Yamibuy", amt: 123.54, cat: "购物" },
+        { d: "12-02", name: "Zelle Payment To", amt: 100.00, cat: "转账" }
       ];
 
       var MERCHANTS = [
-        { name: "Zelle Payment To", amt: 300.00, cnt: 1, cat: "转账" },
-        { name: "Yamibuy", amt: 244.79, cnt: 1, cat: "购物" }
+        { name: "Zelle Payment To", amt: 400.00, cnt: 2, cat: "转账" },
+        { name: "Yamibuy", amt: 370.52, cnt: 2, cat: "购物" },
+        { name: "Amazon", amt: 353.59, cnt: 1, cat: "购物" },
+        { name: "Yami", amt: 244.79, cnt: 1, cat: "购物" }
       ];
 
       var DAILY = [
-        ["11-04", 127.15],
         ["11-05", 300.09],
         ["11-06", 0.00],
         ["11-07", 449.24],
@@ -600,13 +605,18 @@
         ["11-27", 375.53],
         ["11-28", 546.61],
         ["11-29", 569.22],
-        ["11-30", 236.95],
-        ["12-01", 544.79]
+        ["11-30", 306.95],
+        ["12-01", 898.38],
+        ["12-02", 470.52]
       ];
 
       var TXS = [
-        { d: "12-01", name: "Yamibuy", amt: 244.79, cat: "购物" },
-        { d: "12-01", name: "Zelle Payment To", amt: 300.00, cat: "转账" }
+        { d: "12-02", name: "Yamibuy", amt: 123.54, cat: "购物" },
+        { d: "12-02", name: "Zelle Payment To", amt: 100.00, cat: "转账" },
+        { d: "12-02", name: "Yamibuy", amt: 246.98, cat: "购物" },
+        { d: "12-01", name: "Yami", amt: 244.79, cat: "购物" },
+        { d: "12-01", name: "Zelle Payment To", amt: 300.00, cat: "转账" },
+        { d: "12-01", name: "Amazon", amt: 353.59, cat: "购物" }
       ];
 
       function fmt(n) {
@@ -625,8 +635,8 @@
       /* 2D pie chart — overview (hand-built SVG, no chart library) */
       (function buildPie() {
         var PIE = [
-          { name: "转账", pct: 55.1, amt: 300.00, color: "#7d9b76", dark: "#647c5e" },
-          { name: "购物", pct: 44.9, amt: 244.79, color: "#5b7fa6", dark: "#496685" },
+          { name: "购物", pct: 70.8, amt: 968.90, color: "#5b7fa6", dark: "#496685" },
+          { name: "转账", pct: 29.2, amt: 400.00, color: "#7d9b76", dark: "#647c5e" },
           { name: "医疗", pct: 0.0, amt: 0.00, color: "#c0857d", dark: "#9a6a64" },
           { name: "餐饮", pct: 0.0, amt: 0.00, color: "#bfa05a", dark: "#998048" },
           { name: "超市", pct: 0.0, amt: 0.00, color: "#8fa998", dark: "#72877a" },
@@ -839,7 +849,7 @@
       (function buildDaily() {
         var W = 352, H = 122, top = 16, bottom = 20, left = 4, right = 4;
         var plotH = H - top - bottom, plotW = W - left - right;
-        var max = 569.22, min = 0.00, range = max - min;
+        var max = 898.38, min = 0.00, range = max - min;
         function Y(v) { return top + (max - v) / range * plotH; }
         var zeroY = Y(0);
         var n = DAILY.length, slot = plotW / n, bw = Math.floor(slot * 0.62);
@@ -867,8 +877,8 @@
         s += '<line x1="' + left + '" x2="' + (W - right) + '" y1="' + zeroY + '" y2="' + zeroY +
              '" stroke="' + cTxt + '" stroke-width="1" opacity=".55"/>';
         /* peak label (09-25) */
-        var peakX = left + slot * 25 + slot / 2;
-        s += '<text x="' + peakX + '" y="' + (Y(max) - 4) + '" font-size="9" font-weight="700" text-anchor="middle" fill="' + cRed + '">$569</text>';
+        var peakX = left + slot * 26 + slot / 2;
+        s += '<text x="' + peakX + '" y="' + (Y(max) - 4) + '" font-size="9" font-weight="700" text-anchor="middle" fill="' + cRed + '">$898</text>';
         /* sparse date labels */
         [0, 8, 17, 27].forEach(function (i) {
           var cx = left + slot * i + slot / 2;

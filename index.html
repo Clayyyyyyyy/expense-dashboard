@@ -382,7 +382,7 @@
         <!-- 本月结余 -->
         <section class="hero" aria-label="本月结余总览">
           <div class="label">本月结余</div>
-          <div class="big num"><span class="cur">$</span>-1,791.48</div>
+          <div class="big num"><span class="cur">$</span>-1,931.49</div>
           <div class="io">
             <div class="io-row">
               <span class="tag">收入</span>
@@ -391,8 +391,8 @@
             </div>
             <div class="io-row">
               <span class="tag">支出</span>
-              <div class="track"><i class="fill-out" data-w="300.3"></i></div>
-              <span class="amt num">$2,685.70<small>上月 $5,540.82</small></span>
+              <div class="track"><i class="fill-out" data-w="316.0"></i></div>
+              <span class="amt num">$2,825.71<small>上月 $5,540.82</small></span>
             </div>
           </div>
         </section>
@@ -401,12 +401,12 @@
         <section class="grid" aria-label="核心指标">
           <div class="stat">
             <div class="k">支出环比</div>
-            <div class="v num">−51.5%</div>
-            <div class="d">比上月少花 <span class="down num">$2,855.12</span></div>
+            <div class="v num">−49.0%</div>
+            <div class="d">比上月少花 <span class="down num">$2,715.11</span></div>
           </div>
           <div class="stat">
             <div class="k">本月日均支出</div>
-            <div class="v num">$268.57</div>
+            <div class="v num">$256.88</div>
             <div class="d">按本月已过天数计</div>
           </div>
           <div class="stat">
@@ -421,19 +421,19 @@
           </div>
           <div class="stat">
             <div class="k">年累计支出</div>
-            <div class="v num">$63,430.89</div>
+            <div class="v num">$63,570.90</div>
             <div class="d">过去 12 个月合计</div>
           </div>
           <div class="stat">
             <div class="k">12 个月储蓄率</div>
-            <div class="v num">54.5%</div>
-            <div class="d">累计结余 <span class="num">$76,053.29</span></div>
+            <div class="v num">54.4%</div>
+            <div class="d">累计结余 <span class="num">$75,913.28</span></div>
           </div>
         </section>
 
         <!-- 本月分类支出占比（2D 饼图） -->
         <section class="card" aria-label="本月分类支出占比">
-          <h2>本月分类支出占比 <span class="sub">合计 $2,685.70</span></h2>
+          <h2>本月分类支出占比 <span class="sub">合计 $2,825.71</span></h2>
           <div class="chart-box" id="pieChart"></div>
           <div class="pie-legend" id="pieLegend"></div>
         </section>
@@ -442,8 +442,8 @@
         <h2 class="group-title">智能分析</h2>
         <section class="card insight-card c-blue" aria-label="本月总结">
           <h3><span class="ic">📝</span>本月总结</h3>
-          <p>12 月截至 10 日共支出 <b class="num">$2,685.70</b>（28 笔），日均 <b class="num">$268.57</b>；最大单笔 <b class="num">$433.00</b>（Dyson Direct · 12-10）。</p>
-          <p>支出最高分类 <b>购物 <span class="num">$1,711.47</span></b>（占 63.7%）；增长最快 <b>医疗</b>，较上月增加 <b class="num">$329.51</b>（+604.7%）。</p>
+          <p>12 月截至 11 日共支出 <b class="num">$2,825.71</b>（29 笔），日均 <b class="num">$256.88</b>；最大单笔 <b class="num">$433.00</b>（Dyson Direct · 12-10）。</p>
+          <p>支出最高分类 <b>购物 <span class="num">$1,863.01</span></b>（占 65.9%）；增长最快 <b>医疗</b>，较上月增加 <b class="num">$329.51</b>（+604.7%）。</p>
         </section>
         <section class="card insight-card c-red" aria-label="异常消费">
           <h3><span class="ic">⚠️</span>异常消费</h3>
@@ -464,7 +464,7 @@
         <section class="card" aria-label="本月支出分类明细">
           <h2>支出分类 <span class="sub">本月</span></h2>
           <div id="cats"></div>
-          <div class="cat-total"><span>合计</span><span class="num">$2,685.70</span></div>
+          <div class="cat-total"><span>合计</span><span class="num">$2,825.71</span></div>
         </section>
 
         <!-- Top 10 单笔 -->
@@ -516,8 +516,8 @@
           <div class="mrow total-top">
             <span>12 个月合计</span>
             <span class="num">$139,484.18</span>
-            <span class="num">$63,430.89</span>
-            <span class="bal num pos">+$76,053.29<span class="rate">储蓄率 54.5%</span></span>
+            <span class="num">$63,570.90</span>
+            <span class="bal num pos">+$75,913.28<span class="rate">储蓄率 54.4%</span></span>
           </div>
           <div id="months"></div>
         </section>
@@ -528,18 +528,18 @@
       <footer>
         数据来自 Google Sheet「个人支出管理」，每日自动同步<br />
         本页为打开时的快照，金额单位为美元（USD）<br />
-        最后更新：<span id="lastUpdate">2026-12-10</span>
+        最后更新：<span id="lastUpdate">2026-12-11</span>
       </footer>
     </main>
 
     <script>
       var CATS = [
-        { name: "购物", amt: 1711.47, pct: 63.7, color: "#5b7fa6" },
-        { name: "医疗", amt: 384.00, pct: 14.3, color: "#c0857d" },
-        { name: "转账", amt: 199.20, pct: 7.4, color: "#7d9b76" },
-        { name: "水电网", amt: 181.56, pct: 6.8, color: "#7a8b99" },
-        { name: "超市", amt: 98.32, pct: 3.7, color: "#8fa998" },
-        { name: "交通", amt: 91.28, pct: 3.4, color: "#6f9494" },
+        { name: "购物", amt: 1863.01, pct: 65.9, color: "#5b7fa6" },
+        { name: "医疗", amt: 384.00, pct: 13.6, color: "#c0857d" },
+        { name: "转账", amt: 199.20, pct: 7.0, color: "#7d9b76" },
+        { name: "水电网", amt: 181.56, pct: 6.4, color: "#7a8b99" },
+        { name: "超市", amt: 98.32, pct: 3.5, color: "#8fa998" },
+        { name: "交通", amt: 79.75, pct: 2.8, color: "#6f9494" },
         { name: "餐饮", amt: 30.15, pct: 1.1, color: "#bfa05a" },
         { name: "旅行", amt: 0.00, pct: 0.0, color: "#a08b74" },
         { name: "娱乐", amt: 0.00, pct: 0.0, color: "#cfa3a0" },
@@ -560,7 +560,7 @@
         { m: "9月", inc: 8362.80, exp: 10288.40, bal: -1925.60 },
         { m: "10月", inc: 65197.06, exp: 7224.65, bal: 57972.41 },
         { m: "11月", inc: 9133.10, exp: 5540.82, bal: 3592.28 },
-        { m: "12月", inc: 894.22, exp: 2685.70, bal: -1791.48, cur: true }
+        { m: "12月", inc: 894.22, exp: 2825.71, bal: -1931.49, cur: true }
       ];
 
       var TOP10 = [
@@ -571,9 +571,9 @@
         { d: "12-02", name: "Yamibuy", amt: 246.98, cat: "购物" },
         { d: "12-01", name: "Yami", amt: 244.79, cat: "购物" },
         { d: "12-07", name: "Zelle Payment To", amt: 199.20, cat: "转账" },
+        { d: "12-10", name: "Wayfair", amt: 151.54, cat: "购物" },
         { d: "12-02", name: "At&T", amt: 135.11, cat: "水电网" },
-        { d: "12-03", name: "Yami", amt: 123.54, cat: "购物" },
-        { d: "12-03", name: "Yami", amt: 115.23, cat: "购物" }
+        { d: "12-03", name: "Yami", amt: 123.54, cat: "购物" }
       ];
 
       var MERCHANTS = [
@@ -609,28 +609,28 @@
         ["12-04", 31.40],
         ["12-05", 449.50],
         ["12-06", 438.03],
-        ["12-07", 236.73],
+        ["12-07", 230.25],
         ["12-08", 38.05],
-        ["12-09", 21.81],
-        ["12-10", 421.47]
+        ["12-09", 16.76],
+        ["12-10", 573.01]
       ];
 
       var TXS = [
         { d: "12-10", name: "Blink Charging Co Us", amt: -11.53, cat: "其他" },
         { d: "12-10", name: "Dyson Direct", amt: 433.00, cat: "购物" },
-        { d: "12-09", name: "Blink Charging", amt: 15.00, cat: "交通" },
+        { d: "12-10", name: "Wayfair", amt: 151.54, cat: "购物" },
+        { d: "12-09", name: "Amazon", amt: 6.48, cat: "购物" },
+        { d: "12-09", name: "Blink Charging", amt: 3.47, cat: "交通" },
         { d: "12-09", name: "Amazon", amt: 6.81, cat: "购物" },
         { d: "12-08", name: "Trader Joe'S", amt: 38.05, cat: "超市" },
         { d: "12-07", name: "99 Ranch Market", amt: 31.05, cat: "超市" },
         { d: "12-07", name: "Zelle Payment To", amt: 199.20, cat: "转账" },
-        { d: "12-07", name: "Amazon", amt: 6.48, cat: "购物" },
         { d: "12-06", name: "Bkofamerica Mobile 12/05 #Xxxxx9667679 Deposit *Mobile", amt: 0.00, cat: "其他" },
         { d: "12-06", name: "Amazon", amt: 353.59, cat: "购物" },
         { d: "12-06", name: "Amazon", amt: 21.64, cat: "购物" },
         { d: "12-06", name: "Amazon", amt: 46.36, cat: "购物" },
         { d: "12-06", name: "Amazon", amt: 16.44, cat: "购物" },
-        { d: "12-05", name: "Costco", amt: 36.28, cat: "交通" },
-        { d: "12-05", name: "Costco", amt: 29.22, cat: "超市" }
+        { d: "12-05", name: "Costco", amt: 36.28, cat: "交通" }
       ];
 
       function fmt(n) {
@@ -649,12 +649,12 @@
       /* 2D pie chart — overview (hand-built SVG, no chart library) */
       (function buildPie() {
         var PIE = [
-          { name: "购物", pct: 63.7, amt: 1711.47, color: "#5b7fa6", dark: "#496685" },
-          { name: "医疗", pct: 14.3, amt: 384.00, color: "#c0857d", dark: "#9a6a64" },
-          { name: "转账", pct: 7.4, amt: 199.20, color: "#7d9b76", dark: "#647c5e" },
-          { name: "水电网", pct: 6.8, amt: 181.56, color: "#7a8b99", dark: "#626f7a" },
-          { name: "超市", pct: 3.7, amt: 98.32, color: "#8fa998", dark: "#72877a" },
-          { name: "其他", pct: 4.1, amt: 111.15, color: "#d9d4cb", dark: "#aeaaa2" }
+          { name: "购物", pct: 65.9, amt: 1863.01, color: "#5b7fa6", dark: "#496685" },
+          { name: "医疗", pct: 13.6, amt: 384.00, color: "#c0857d", dark: "#9a6a64" },
+          { name: "转账", pct: 7.0, amt: 199.20, color: "#7d9b76", dark: "#647c5e" },
+          { name: "水电网", pct: 6.4, amt: 181.56, color: "#7a8b99", dark: "#626f7a" },
+          { name: "超市", pct: 3.5, amt: 98.32, color: "#8fa998", dark: "#72877a" },
+          { name: "其他", pct: 3.5, amt: 99.62, color: "#d9d4cb", dark: "#aeaaa2" }
       ];
         var cx = 176, cy = 100, rO = 82;
         var GAP = 0;
